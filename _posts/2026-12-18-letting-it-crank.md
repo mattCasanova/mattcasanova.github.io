@@ -55,7 +55,7 @@ The second failure is about the code.
 
 I'm still trying to decide how much we should care about code. That's why, on this project, I was okay letting Claude crank and build it however it wanted.
 
-Uncle Bob says you shouldn't care about the code. Well, no, that's too strong. He doesn't say that. He says you [have to care about the architecture](/2026/07/07/blade-runners/). And I wasn't.
+Uncle Bob says you shouldn't care about the code. Well, no, that's too strong. He doesn't say that. He says you [have to care about the architecture](/2026/07/07/blade-runners/). And I wasn't. I'd already seen this in October, when AI [put everything in main](/2026/10/02/everything-in-main/) on my Vulkan port.
 
 I do still care about architecture. Maybe not every line, but the architecture. When I looked at the code, I saw a massive amount of bloat from building out these features, and I didn't like it.
 
