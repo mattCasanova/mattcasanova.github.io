@@ -16,6 +16,8 @@ So I asked Grok and Claude, trying to get multiple opinions: should we do a rewr
 
 In the end, it couldn't do the refactor. It was the same story as before: it spent hours going piece by piece, and then it just gave up. I was very shocked. I still don't know why it couldn't do it.
 
+In the end, letting it crank produced code that just wasn't very good. The same thing happened with the first version of my [Vulkan engine](/2026/10/02/everything-in-main/).
+
 ### A blank window
 
 So now I'm doing the rewrite. I started up a new agent, put all the old code in an `old/` folder, and restarted the repo from a blank window, so that I can control the architecture.
