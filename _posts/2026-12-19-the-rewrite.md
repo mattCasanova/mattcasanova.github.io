@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The Rewrite"
+date: 2026-12-19 09:00:00 -0800
 tags: [flux, ai, architecture, rust, workflow]
 summary: "A Flux update: the refactor I let the agents do piece by piece ran for hours and then gave up. So the old code is in a folder called old, and I'm rewriting Flux from a blank window, architecture first."
 ---
